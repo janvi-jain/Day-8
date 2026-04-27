@@ -1,0 +1,36 @@
+body {
+      background: #f5f7fb;
+    }
+
+    .app-title {
+      font-weight: 600;
+    }
+
+    .note-card {
+      border: none;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+      position: relative;
+      transition: 0.2s;
+    }
+
+    .note-card:hover {
+      transform: translateY(-3px);
+    }
+
+    .note-text {
+      word-wrap: break-word;
+      overflow-wrap: break-word;
+      padding-right: 25px;
+    }
+
+    .delete-btn {
+      position: absolute;
+      top: 8px;
+      right: 10px;
+      font-size: 12px;
+    }
+
+    .empty {
+      color: gray;
+    }

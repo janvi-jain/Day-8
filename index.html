@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Notes App</title>
+
+  <!-- Bootstrap -->
+  <link rel="stylesheet" href="./assets/css/bootstrap.min.css">
+  
+  <!-- CSS -->
+   <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+
+<body>
+
+  <div class="container py-5">
+    <h2 class="text-center mb-4 app-title">📝 Notes App</h2>
+    <div class="row g-2 mb-4">
+      <div class="col-md-10 col-12">
+        <textarea id="noteInput" class="form-control" placeholder="Write your note..."></textarea>
+      </div>
+      <div class="col-md-2 col-12 d-grid">
+        <button onclick="addNote()" class="btn btn-primary">Add</button>
+      </div>
+    </div>
+
+    <div id="notesContainer" class="row g-3"></div>
+    <p id="emptyMsg" class="text-center empty mt-4">No notes yet...</p>
+
+  </div>
+
+  <script src="./assets/js/script.js"></script>
+
+</body>
+</html>
